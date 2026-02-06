@@ -1,0 +1,75 @@
+body{
+    background-color: rgb(16, 15, 15);
+    color: white;
+}
+nav{background-color:black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+}
+nav h1 {
+    color:antiquewhite;
+    font-size: 25px;
+}
+nav div a {
+    color: aliceblue;
+    text-decoration: none;
+    margin-left: 10px;
+}
+nav div {
+    display: flex;
+    align-items:center;
+    h3 {
+        color: burlywood;
+        margin-right: 10px;
+        cursor: pointer;
+    }
+    button {
+        background-color: rgb(64, 66, 42);
+        color: aliceblue;
+        border: none;
+        padding: 5px 10px;
+        border-radius: 8px;
+        font-size: 20px;
+        cursor: pointer;
+        
+    }
+}
+.main-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    width: 60%;
+    margin-top: 80px;
+    margin-left: 24px;
+    padding:20px;
+    
+    button{
+        background-color: rgb(233, 210, 188);
+        color: rgb(30, 26, 26);
+        padding: 5px 10px;
+        border: none;
+        border-radius: 12px;
+        
+        
+    }
+
+    
+}
+.centre{
+    background-image: url("https://media.gettyimages.com/id/2154076505/photo/graffiti-style-binary-language-with-overlapping-code-snippets-with-hacked-glitch-effect.jpg?s=612x612&w=0&k=20&c=K94w6XXKIDfS8J9A7BIKwem-RfWV2Xy0kfdEaFvOmD8=");
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: inherit;
+    img{
+        width: 1200px;
+        height: auto;
+        
+    }
+
+}
